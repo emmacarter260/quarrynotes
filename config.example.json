@@ -1,0 +1,6 @@
+{
+  "groupKey": "replace-with-the-group-key",
+  "port": 0,
+  "syncPath": "/yard/block-sync",
+  "streamPath": "/yard/block-feed"
+}

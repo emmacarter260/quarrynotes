@@ -1,0 +1,14 @@
+{
+  "name": "quarrynotes",
+  "version": "1.0.0",
+  "description": "Stone yard block log: cut lists, yard checks and delivery notes for one workshop group.",
+  "main": "app.js",
+  "private": true,
+  "license": "UNLICENSED",
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "start": "node app.js"
+  }
+}
